@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio — Juan Esteban</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <div class="avatar" aria-hidden="true">JE</div>
+        <div class="brand-info">
+          <div class="brand-name">Juan Esteban López Bedoya</div>
+          <div class="brand-role">Desarrollador Frontend</div>
+        </div>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html#projects">Proyectos</a>
+        <a href="index.html#about">Sobre mí</a>
+        <a href="index.html#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top" aria-labelledby="intro-title">
+        <div class="intro">
+          <h1 id="intro-title">Hola, soy Juan Esteban</h1>
+          <p>Construyo interfaces limpias y funcionales usando HTML y CSS. Aquí están algunos proyectos realizados para
+            la materia "PROGRAMACIÓN EN HTML".</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">Ver proyectos</a>
+            <a class="btn" href="./docs/Juan Esteban.pdf" download>Descargar CV</a>
+          </div>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-location">Ubicación: Tuluá, Colombia</div>
+          <div class="hero-availability">Disponible para prácticas</div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="projects-title">Proyectos</h2>
+        <div class="grid">
+          <!-- Project 1 -->
+          <article class="card" aria-labelledby="p1-title">
+            <a href="project-1.html" aria-describedby="p1-desc">
+              <img src="img/portfolio/project-1.png" alt="Captura del proyecto 1">
+            </a>
+            <div class="card-body">
+              <div class="card-title" id="p1-title">Proyecto 1 — Sitio estático</div>
+              <div class="card-desc" id="p1-desc">Sitio estático con diseño responsivo usando CSS Grid y Flexbox.</div>
+              <div class="tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <a class="link" href="project-1.html">Ver detalles</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card" aria-labelledby="p2-title">
+            <a href="project-2.html">
+              <img src="img/portfolio/project-2.png" alt="Captura del proyecto 2">
+            </a>
+            <div class="card-body">
+              <div class="card-title" id="p2-title">Proyecto 2 — Portfolio</div>
+              <div class="card-desc">Mini-portafolio sin JavaScript para mostrar proyectos y casos de estudio.</div>
+              <div class="tags">
+                <span class="tag">HTML</span><span class="tag">CSS Animations</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <a class="link" href="project-2.html">Ver detalles</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card" aria-labelledby="p3-title">
+            <a href="project-3.html">
+              <img src="img/portfolio/project-3.png" alt="Captura del proyecto 3">
+            </a>
+            <div class="card-body">
+              <div class="card-title" id="p3-title">Proyecto 3 — Landing</div>
+              <div class="card-desc">Landing page informativa con uso de tipografía y jerarquía visual.</div>
+              <div class="tags">
+                <span class="tag">Accessibilidad</span><span class="tag">Layout</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <a class="link" href="project-3.html">Ver detalles</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section-gap">
+        <h2>Sobre mí</h2>
+        <p class="muted">Lo que realmente me apasiona de mi trabajo es resolver problemas complejos de forma limpia y
+          eficiente, asegurando siempre la calidad del código y una excelente experiencia para el usuario final.</p>
+      </section>
+
+      <section id="contact" class="section-gap-sm">
+        <h2>Contacto</h2>
+        <p class="muted">Correo: <a href="mailto:juanesteban1022@gmail.com"
+            class="naranja-link">juanesteban1022@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      Hecho con HTML &amp; CSS — © 2026 Juan Esteban
+    </footer>
+  </div>
+</body>
+
+</html>
